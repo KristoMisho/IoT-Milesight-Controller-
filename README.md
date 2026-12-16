@@ -13,4 +13,4 @@ Questa repository raccoglie tre file di codice sorgente relativi all'integrazion
 
 3. **Workflow Beaver IoT — Nodo Code**
    
-   Codice pensato per essere usato all'interno di un nodo *Code* del workflow di **Beaver IoT** per aggirare un problema sul formato dei pacchetti in entrata. Risulta però **inefficace** perché `embeddedBroker` di Beaver IoT esegue una doppia codifica da **Base64** a **UTF-8** sul pacchetto in entrata, corrompendo i dati.
+   Codice pensato per essere usato all'interno di un nodo *Code* del workflow di **Beaver IoT** per aggirare un problema sul formato dei pacchetti in entrata. Risulta però **inefficace** perché `EmbeddedBroker` di Beaver IoT esegue una doppia codifica da **Base64** a **UTF-8** sul pacchetto in entrata, corrompendo i dati.
