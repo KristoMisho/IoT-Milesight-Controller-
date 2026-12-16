@@ -1,5 +1,5 @@
-# IoT-Milesight-Controller-
-# Codice sorgente — 
+# IoT-Milesight-Controller-Codice sorgente  
+
 
 Questa repository raccoglie tre file di codice sorgente relativi all'integrazione e alla gestione dei dispositivi IoT:
 
